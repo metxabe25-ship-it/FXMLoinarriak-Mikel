@@ -1,5 +1,7 @@
 package eus.liburutegia.controller;
 
+import eus.liburutegia.Pantaila;
+import eus.liburutegia.SceneManager;
 import javafx.fxml.FXML;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.ComboBox;
@@ -8,6 +10,8 @@ import javafx.scene.control.RadioButton;
 import javafx.scene.control.Slider;
 import javafx.scene.control.TextField;
 import javafx.scene.control.ToggleGroup;
+
+import java.io.IOException;
 
 public class BilaketaController {
 
@@ -55,5 +59,11 @@ public class BilaketaController {
         formatuaGroup.selectToggle(formatuaGroup.getToggles().get(0));
         eskuragarriCheck.setSelected(false);
         mezuaLabel.setText("");
+    }
+
+    /** "Liburu berria" botoia: liburu-frorm.fxml irekitzeko. */
+    @FXML
+    private void liburuBerria() throws IOException {
+        SceneManager.aldatu(Pantaila.FORMULARIOA);
     }
 }

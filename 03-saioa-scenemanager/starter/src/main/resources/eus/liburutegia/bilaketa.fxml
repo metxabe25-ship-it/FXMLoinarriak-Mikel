@@ -73,6 +73,7 @@
             <HBox spacing="10" alignment="CENTER_RIGHT">
                 <Button text="Garbitu" onAction="#garbitu"/>
                 <Button text="Bilatu" onAction="#bilatu" styleClass="nagusia"/>
+                <Button text="Liburu berria" onAction="#liburuBerria" styleClass="nagusia"/>
             </HBox>
             <Label fx:id="mezuaLabel" wrapText="true"/>
         </VBox>
