@@ -24,14 +24,15 @@ public class LiburuFormController {
 
     // FXMLan: onAction="#gorde"
     @FXML
-    private void gorde() {
-        String urtea = urteaField.getText().trim();
-        if (!urtea.matches("\\d{1,4}")) {
-            mezuaLabel.setText("Errorea: urteak zenbakia izan behar du.");
-            return;
-        }
-        mezuaLabel.setText("Gordeta: " + izenburuaField.getText()
-                + " (" + egileaField.getText() + ", " + urtea + ")");
+    private void gorde() throws IOException {
+        String mezua = "Gordeta: " + izenburuaField.getText()
+                + " (" + egileaField.getText()
+                + ", " + urteaField.getText() + ")";
+
+        BilaketaController controller =
+                (BilaketaController) SceneManager.aldatu(Pantaila.BILAKETA);
+
+        controller.mezuaErakutsi(mezua);
     }
 
     @FXML

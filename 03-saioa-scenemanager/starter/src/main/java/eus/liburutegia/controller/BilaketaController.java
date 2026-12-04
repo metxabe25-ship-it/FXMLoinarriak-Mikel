@@ -66,4 +66,9 @@ public class BilaketaController {
     private void liburuBerria() throws IOException {
         SceneManager.aldatu(Pantaila.FORMULARIOA);
     }
+
+    /** Mezua gordetzeko motodoa */
+    public void mezuaErakutsi(String mezua) {
+        mezuaLabel.setText(mezua);
+    }
 }

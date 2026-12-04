@@ -13,7 +13,7 @@ public class SceneManager {
         SceneManager.scene = scene;
     }
 
-    public static void aldatu(Pantaila pantaila)
+    public static Object aldatu(Pantaila pantaila)
             throws IOException {
 
         FXMLLoader loader = new FXMLLoader(
@@ -23,5 +23,7 @@ public class SceneManager {
         Parent root = loader.load();
 
         scene.setRoot(root);
+
+        return loader.getController();
     }
 }
