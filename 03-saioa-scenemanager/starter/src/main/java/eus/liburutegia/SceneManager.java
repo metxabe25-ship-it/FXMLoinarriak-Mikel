@@ -9,6 +9,8 @@ import java.io.IOException;
 public class SceneManager {
     private static Scene scene;
 
+    // Aldaketak
+
     public static void init(Scene scene) {
         SceneManager.scene = scene;
     }

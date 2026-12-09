@@ -66,7 +66,7 @@
         </GridPane>
     </center>
 
-    <!-- BEHEAN: botoiak eta mezua -->
+    <!-- BEHEAN: botoiak eta mezua. Aldaketak -->
     <bottom>
         <VBox spacing="10">
             <BorderPane.margin><Insets top="20"/></BorderPane.margin>

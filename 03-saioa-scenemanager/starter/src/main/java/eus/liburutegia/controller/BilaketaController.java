@@ -50,7 +50,7 @@ public class BilaketaController {
         mezuaLabel.setText(mezua);
     }
 
-    /** "Garbitu" botoia: hasierako egoerara itzuli. */
+    /** "Garbitu" botoia: hasierako egoerara itzuli. Aldaketak */
     @FXML
     private void garbitu() {
         testuaField.clear();

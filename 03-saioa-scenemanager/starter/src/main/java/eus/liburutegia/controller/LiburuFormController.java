@@ -10,7 +10,7 @@ import java.io.IOException;
 
 public class LiburuFormController {
 
-    // Eremuen izenak FXMLko fx:id-ekin bat etorri behar dira.
+    // Eremuen izenak FXMLko fx:id-ekin bat etorri behar dira. Aldaketak
     @FXML private TextField izenburuaField;
     @FXML private TextField egileaField;
     @FXML private TextField urteaField;
@@ -22,7 +22,7 @@ public class LiburuFormController {
         mezuaLabel.setText("Bete datuak eta sakatu Gorde.");
     }
 
-    // FXMLan: onAction="#gorde"
+    // FXMLan: onAction="#gorde". Aldaketak
     @FXML
     private void gorde() throws IOException {
         String mezua = "Gordeta: " + izenburuaField.getText()
