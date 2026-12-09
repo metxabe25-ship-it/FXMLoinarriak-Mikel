@@ -63,10 +63,10 @@ public class BilaketaController {
     void garbitu(ActionEvent event) {
         testuatxt.clear();
         generoacmb.getSelectionModel().selectFirst();
-        urteasld.setValue(1);
-        formatuaDP.selectToggle(formatuaDP.getToggles().get(0));
+        urteasld.setValue(2000);
+        papereanrb.setSelected(true);
         eskuragarrichk.setSelected(false);
-        mezualbl.setText(null);
+        mezualbl.setText("");
     }
 
     @FXML

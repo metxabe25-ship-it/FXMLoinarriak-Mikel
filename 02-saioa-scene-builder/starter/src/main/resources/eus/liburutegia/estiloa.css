@@ -1,0 +1,26 @@
+/* Atzeko kolorea */
+.root {
+    -fx-background-color: #F1F5F9;
+}
+
+/* Izenburua */
+.izenburua {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+/* Bilatu botoia */
+.bilatu {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+}
+
+/* Beheko mezua */
+#mezualbl {
+    -fx-text-fill: #15803D;
+}
+
+/* Sagua botoiaren gainean dagoenean */
+.bilatu:hover {
+    -fx-background-color: #1D4ED8;
+}
